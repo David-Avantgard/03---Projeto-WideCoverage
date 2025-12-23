@@ -1,0 +1,103 @@
+/* ===================================================
+   Author: David Carvalho — Front-end Developer
+   Project: 
+   Created: 
+   Purpose: CSS reset + base configuration
+   =================================================== */
+
+* {
+    margin: 0;                 /* default margin reset */
+    padding: 0;                /* default padding reset */
+    box-sizing: border-box;    /* consistent box model */
+    font-family: "Poppins", sans-serif; /* font */
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.menu {
+    margin-right: 32px;      /* Distancia cada nome menu*/
+    font-weight: 400;        /* Escolha da mode fonte Menu */
+    font-size: 14px;         /* Tamanho da Fonte */
+    line-height: 21px;       /* Espessur da Fonte */
+    text-align: center;      /* Fonte Centralizada */
+    letter-spacing: 0.875px; /* Distancia entre cada menu */
+    color: #17233D;        /* Cor da Fonte */
+    cursor: pointer;
+}
+
+.button-Up {
+    background: #6FBF44;        /* cor de fundo do botão */
+    border: 1px solid #4CB538;  /* borda com cor e espessura */
+    border-radius: 6px;           /* cantos arredondados */
+    width: 124px;                 /* largura do botão */
+    height: 51px;                 /* altura do botão */
+    
+    font-weight: 500;     /* peso da fonte */
+    font-size: 16px;      /* tamanho do texto */
+    line-height: 24px;    /* altura da linha do texto */
+    letter-spacing: 1px;  /* espaçamento entre letras */
+    color: #FFFFFF;     /* cor do texto */
+    cursor: pointer;      /* cursor de clique (mãozinha) */
+}
+
+img {
+    display: inline-block; /* coloca a imagem em linha */
+    margin-top: 120px;     /* adiciona espaço acima da imagem */
+    margin-left: 30px;     /* adiciona espaço à esquerda da imagem */
+}
+
+div {
+    display: inline-block; /* colocando a <div> em linha com a imagem */
+    width: 495px;            /* tamnaho da caixa <div> h1 p */
+    margin-left: 75px;     /* margem esquerda da caixa <div> */
+}
+
+h1 {
+    font-weight: 700;      /* peso da fonte (quão fina ou grossa ela é) */
+    font-size: 62px;       /* tamanho da fonte */
+    line-height: 82px;     /* altura da linha (espaço entre uma linha e outra) */
+    letter-spacing: 0.5px; /* espaçamento entre as letras */
+    color: #161A49;      /* cor do texto */
+}
+
+p {
+    margin-top: 47px;
+    margin-bottom: 55px;
+    font-weight: 400;       /* peso da fonte (quão fina ou grossa ela é) */
+    font-size: 18px;        /* tamanho da fonte */
+    line-height: 33px;      /* altura da linha (espaço entre uma linha e outra) */
+    letter-spacing: 0.5px;  /* espaçamento entre as letras */
+    color: #4B505A;       /* cor texto do paragrafo */ 
+}
+
+.button-LearnMore {
+  
+    margin-top: 30px;
+    /* Tipografia */
+    font-weight: 500; 
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+   
+    /* Aparência */
+    background: transparent;
+    border: none;
+    border-radius: 0px;
+    
+    /* Dimensões */
+    width:  0px;
+    height: 0px;
+    
+    /* Usabilidade */
+    cursor: pointer; 
+}
+
+
+
+
+
+
